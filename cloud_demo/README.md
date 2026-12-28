@@ -1,5 +1,7 @@
 # Public Streamlit research viewer
 
+**Live public deployment:** [Brain MRI Segmentation 2.0](https://kanishk-mri-segmentation.streamlit.app/) (verified 28 Dec 2026).
+
 The hosted viewer is intentionally lightweight: it replays stored, genuine predicted masks from the trained 40-case pilot, rather than loading TensorFlow or accepting medical uploads. Full live inference remains in App_v2.py. The numerical benchmark and checkpoints are unchanged.
 
 Each of the six held-out cases contributes six uniformly spaced positions among retained nonblank axial slices (indices rounded from linspace), regardless of annotation or model performance. The sample contains all four input modalities for display as uint8 normalized 64×64 images, binary reference and predicted masks, actual per-slice Dice, and axial indices. Case identifiers and raw source volumes are absent. The source models were reloaded and aggregate metrics recalculated over all 211 held-out slices, matching the published pilot to 0.001.
@@ -13,7 +15,7 @@ Branch: `mri-v2-benchmark`
 Main file: `cloud_demo/app.py`  
 Python: 3.12 recommended. The entrypoint's requirements.txt only installs lightweight dependencies.
 
-After signing into [Streamlit Community Cloud](https://share.streamlit.io/) with the repository owner's GitHub account, choose Create app, deploy an existing app, select the above repo/branch/path, and deploy. Only add its actual verified public URL to the GitHub README after the service reports the app working.
+After signing into [Streamlit Community Cloud](https://share.streamlit.io/) with the repository owner's GitHub account, choose Create app, deploy an existing app, select the above repo/branch/path, and deploy. The viewer is deployed and publicly accessible at the verified URL above.
 
 ## Local check
 
