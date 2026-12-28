@@ -2,6 +2,10 @@
 
 ## Latest project: MRI Segmentation 2.0
 
+[![Open public Streamlit viewer](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kanishk-mri-segmentation.streamlit.app/)
+
+The hosted demo replays genuine held-out model outputs interactively; the full experiment supports live local inference.
+
 The [MRI 2.0 experiment branch](https://github.com/kaniskvajpai/Brain-tumour-segmentation/tree/mri-v2-benchmark) compares U-Net and a TransUNet-inspired hybrid on the publicly licensed MSD brain MRI dataset. See the [real 40-case pilot, training logs and actual Windows dashboard screenshots](https://github.com/kaniskvajpai/Brain-tumour-segmentation/tree/mri-v2-benchmark/docs/pilot). Six held-out cases; preliminary patient-macro Dice 0.583 and 0.626 respectively. Not clinical validation.
 
 ![Real locally running MRI 2.0 dashboard](https://raw.githubusercontent.com/kaniskvajpai/Brain-tumour-segmentation/882148d6df1e6d73d9703d33cb1bb3d14a8d8a8d/docs/screenshots/mri-dashboard-overview.png)
