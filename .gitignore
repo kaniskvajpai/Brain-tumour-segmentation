@@ -166,3 +166,9 @@ artifacts/
 *.hdf5
 *.h5
 .deps/
+
+# v2 MRI data and outputs: preserve privacy and provenance.
+cache/
+*.nii
+*.nii.gz
+*.npz
