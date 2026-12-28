@@ -6,7 +6,9 @@
 
 ### MRI 2.0 public Streamlit viewer
 
-The [Community Cloud-ready viewer](cloud_demo/README.md) provides interactive replay of genuine stored held-out predictions; full locally executed inference remains in App_v2.py. No public deployment URL is claimed until tested.
+[![Open public Streamlit viewer](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kanishk-mri-segmentation.streamlit.app/)
+
+The [deployed Community Cloud viewer](https://kanishk-mri-segmentation.streamlit.app/) provides interactive replay of genuine stored held-out predictions; full locally executed inference remains in App_v2.py. Public deployment and interactive case selection verified on 28 Dec 2026.
 
 ### MRI 2.0 running locally on Windows
 
