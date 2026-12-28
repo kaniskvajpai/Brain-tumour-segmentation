@@ -19,6 +19,22 @@ The hybrid's higher observed Dice and lower false-positive slice frequency on th
 
 Evidence: [actual comparison JSON](comparison.json); [U-Net training history](unet_history.csv); [hybrid training history](hybrid_history.csv). Both model checkpoints were saved and reloaded; the real-held-out-case Streamlit UI was also exercised successfully via AppTest. Raw cases, case-level manifests, cache, and model weights are not published here.
 
+## Verified local dashboard
+
+Original screenshots from the project owner's Windows Streamlit session, 28 Dec 2026. Localhost is not a public deployment URL.
+
+![Actual local dashboard metrics](../screenshots/mri-dashboard-overview.png)
+
+![T2w held-out axial slice 88, actual reference and predicted overlays](../screenshots/mri-t2w-prediction.png)
+
+*Example slice: U-Net Dice 0.500; hybrid Dice 0.000. The aggregate hybrid advantage does not imply success on every slice.*
+
+![FLAIR held-out axial slice 68, actual failure example](../screenshots/mri-flair-failure-example.png)
+
+*Example slice: U-Net Dice 0.049; hybrid Dice 0.000. These are genuine failure cases, not a diagnosis.*
+
+MRI portions of these screenshots are 64×64 resized derived visualizations of the publicly licensed MSD Task01 dataset, with red experimental prediction overlays. Dataset attribution: Simpson et al. ([arXiv:1902.09063](https://arxiv.org/abs/1902.09063)), Antonelli et al. ([DOI](https://doi.org/10.1038/s41467-022-30695-9)); [source](https://medicaldecathlon.com/); imaging content and its adaptations CC BY-SA 4.0 ([license](https://creativecommons.org/licenses/by-sa/4.0/)). Original screenshot bytes preserved; the displayed imaging content is not raw source volumes or participant manifests.
+
 ## Reproduce this pilot
 
 ```bash

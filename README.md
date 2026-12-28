@@ -2,6 +2,14 @@
 
 > **Experimental MRI 2.0:** [Four-modality MSD benchmark and Colab GPU workflow](docs/MRI_V2.md). [Real 40-case CPU pilot results](docs/pilot/README.md) are now available (experimental, not clinical); the LGG baseline below remains unchanged.
 
+
+
+### MRI 2.0 running locally on Windows
+
+![Real Windows Streamlit dashboard, aggregate test results](docs/screenshots/mri-dashboard-overview.png)
+
+*Original screenshot provided by the project owner after running the trained models locally (28 Dec 2026). The 40-case pilot, including 6 held-out cases, is a preliminary research benchmark, not clinical validation. [Actual prediction screenshots and failure examples](docs/pilot/README.md#verified-local-dashboard).*
+
 **Reproducible 2D U-Net research baseline · TensorFlow/Keras · interactive Streamlit demo**
 
 An engineering portfolio project for learning how to pair MRI slices with pixel-level annotations, prevent cross-patient data leakage, train a segmentation model, and communicate its evaluation. The system targets annotated FLAIR abnormality regions in the historical LGG dataset layout; it is not a tumor diagnosis or clinical prediction system.
