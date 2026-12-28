@@ -1,0 +1,79 @@
+{
+  "config": {
+    "scope": "msd-task01",
+    "split_sha256": "283afad3f15e094e275e77e8ed738ee2e84b0bffa18a1cb97f147b7f3fc375c4",
+    "size": 64,
+    "stride": 4,
+    "seed": 42,
+    "case_counts": {
+      "train": 28,
+      "validation": 6,
+      "test": 6
+    },
+    "slice_counts": {
+      "train": 980,
+      "validation": 202,
+      "test": 211
+    },
+    "epochs_requested": 6,
+    "base": 8,
+    "batch": 8,
+    "learning_rate": 0.0001,
+    "threshold": 0.5,
+    "tensorflow": "2.21.0",
+    "task": "binary whole annotated lesion",
+    "hybrid": "TransUNet-inspired compact CNN + transformer, not exact published TransUNet"
+  },
+  "models": {
+    "unet": {
+      "architecture": "unet",
+      "parameters": 488097,
+      "epochs_completed": 6,
+      "best_epoch": 6,
+      "training_seconds": 100.5,
+      "threshold": 0.5,
+      "participants": 6,
+      "slices": 211,
+      "positive_slices": 106,
+      "negative_slices": 105,
+      "patient_macro": {
+        "dice": 0.5833310549722848,
+        "iou": 0.42250684222855606
+      },
+      "slice_macro_all": {
+        "dice": 0.5681369274384538,
+        "iou": 0.5050297390368361
+      },
+      "slice_macro_positive_ground_truth_only": {
+        "dice": 0.49883860084446924,
+        "iou": 0.3732195748752115
+      },
+      "negative_slice_false_positive_rate": 0.3619047619047619
+    },
+    "hybrid": {
+      "architecture": "hybrid",
+      "parameters": 755105,
+      "epochs_completed": 6,
+      "best_epoch": 6,
+      "training_seconds": 115.63,
+      "threshold": 0.5,
+      "participants": 6,
+      "slices": 211,
+      "positive_slices": 106,
+      "negative_slices": 105,
+      "patient_macro": {
+        "dice": 0.6257664657853371,
+        "iou": 0.47520399627178134
+      },
+      "slice_macro_all": {
+        "dice": 0.7361228811108729,
+        "iou": 0.6750046612814032
+      },
+      "slice_macro_positive_ground_truth_only": {
+        "dice": 0.5596408293810772,
+        "iou": 0.4379809767016612
+      },
+      "negative_slice_false_positive_rate": 0.08571428571428572
+    }
+  }
+}

@@ -4,6 +4,10 @@
 
 
 
+### MRI 2.0 public Streamlit viewer
+
+The [Community Cloud-ready viewer](cloud_demo/README.md) provides interactive replay of genuine stored held-out predictions; full locally executed inference remains in App_v2.py. No public deployment URL is claimed until tested.
+
 ### MRI 2.0 running locally on Windows
 
 ![Real Windows Streamlit dashboard, aggregate test results](docs/screenshots/mri-dashboard-overview.png)
