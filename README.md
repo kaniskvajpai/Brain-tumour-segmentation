@@ -1,6 +1,6 @@
 # Brain MRI Segmentation
 
-> **Experimental MRI 2.0:** [Four-modality MSD benchmark and Colab GPU workflow](docs/MRI_V2.md). Real-data metrics are pending training; the LGG baseline below remains unchanged.
+> **Experimental MRI 2.0:** [Four-modality MSD benchmark and Colab GPU workflow](docs/MRI_V2.md). [Real 40-case CPU pilot results](docs/pilot/README.md) are now available (experimental, not clinical); the LGG baseline below remains unchanged.
 
 **Reproducible 2D U-Net research baseline · TensorFlow/Keras · interactive Streamlit demo**
 
