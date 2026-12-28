@@ -1,5 +1,7 @@
 # Brain MRI Segmentation
 
+> **Experimental MRI 2.0:** [Four-modality MSD benchmark and Colab GPU workflow](docs/MRI_V2.md). Real-data metrics are pending training; the LGG baseline below remains unchanged.
+
 **Reproducible 2D U-Net research baseline · TensorFlow/Keras · interactive Streamlit demo**
 
 An engineering portfolio project for learning how to pair MRI slices with pixel-level annotations, prevent cross-patient data leakage, train a segmentation model, and communicate its evaluation. The system targets annotated FLAIR abnormality regions in the historical LGG dataset layout; it is not a tumor diagnosis or clinical prediction system.
