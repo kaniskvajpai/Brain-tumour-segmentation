@@ -2,7 +2,7 @@
 
 [Open the GPU training notebook in Google Colab](https://colab.research.google.com/github/kaniskvajpai/Brain-tumour-segmentation/blob/mri-v2-benchmark/MRI_V2_Colab.ipynb).
 
-This experimental branch preserves the original LGG workflow and adds a **separate** benchmark on four-modality brain MRI from Medical Segmentation Decathlon (MSD Task01). No genuine real-data metrics are claimed before training. The hybrid is a compact **TransUNet-inspired** architecture (CNN encoder, tokenized bottleneck, positional embeddings, two self-attention blocks, U-Net decoder), not an exact implementation or reproduction of published TransUNet. Both models are trained from scratch.
+This experimental branch preserves the original LGG workflow and adds a **separate** benchmark on four-modality brain MRI from Medical Segmentation Decathlon (MSD Task01). A separate [real 40-case CPU pilot](pilot/README.md) is now documented; the larger randomized Colab experiment below remains pending. The hybrid is a compact **TransUNet-inspired** architecture (CNN encoder, tokenized bottleneck, positional embeddings, two self-attention blocks, U-Net decoder), not an exact implementation or reproduction of published TransUNet. Both models are trained from scratch.
 
 ## Dataset and licensing
 
@@ -52,4 +52,4 @@ python -m unittest discover -s tests -v
 python -m tests.smoke_v2
 ```
 
-Smoke tests use invented 4-channel NIfTI volumes, **not MRI**, and validate both training paths, model reload, test evaluation and Streamlit app. One-epoch toy scores are not accuracy claims. Real-data training is the next step.
+Smoke tests use invented 4-channel NIfTI volumes, **not MRI**, and validate both training paths, model reload, test evaluation and Streamlit app. One-epoch toy scores are not accuracy claims. See the [genuine CPU pilot](pilot/README.md); the next step is a larger independently chosen GPU benchmark.
