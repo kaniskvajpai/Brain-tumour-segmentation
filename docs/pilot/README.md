@@ -21,7 +21,7 @@ Evidence: [actual comparison JSON](comparison.json); [U-Net training history](un
 
 ## Verified local dashboard
 
-Original screenshots from the project owner's Windows Streamlit session, 28 Dec 2026. Localhost is not a public deployment URL.
+Original screenshots from the project owner's Windows Streamlit session, 28 Dec 2026. The original screenshots show localhost. A separate [public Streamlit viewer](https://kanishk-mri-segmentation.streamlit.app/) has since been deployed; it interactively replays authentic held-out predictions, not new inference.
 
 ![Actual local dashboard metrics](../screenshots/mri-dashboard-overview.png)
 
